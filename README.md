@@ -1,12 +1,24 @@
 # Intraday multifractality in XAUUSD
 
+## v1.1.0 source revision — code and documentation only; release pending
+ 
+The targeted fixed-zero-mask correction to sign and magnitude shuffling holds the observed zero-return positions fixed and permutes only nonzero signs or magnitudes within intraday slots, preserving the intended invariants. The corrected inference uses 796 new draws and 2,388 unaffected historical draws (3,184 combined records); the original 3,184-record Stage 8 library is historical only. Both primary BH families were recalculated (32 adjusted values across 96 contrasts), with all eight global compatibility classifications unchanged. These are archived results: no new simulation or complete independent reproduction is claimed by this repository revision.
+ 
+The code in [revisions/v1.1.0](revisions/v1.1.0/PUBLIC_SCOPE.md) is the unmodified definitive code subset. Numerical CSVs, detailed market-derived diagnostics, reviewer manuscript/supplement and editorial files are not redistributed. The original integrity manifests and script guards include authorized reference filenames and SHA-256 fingerprints only; they do not provide the private reference data. The original scripts and historical files are preserved, but the verification and targeted rerun tools require separately obtained authorized reference files at their original paths. See the public-scope note for details.
+ 
+The MF-DFA estimator sensitivity and archive-grid diagnostics indicate sensitivity to the moment and scale grid: the reconstructed integer maxima were 680 and 682 instead of 681 and 683, recovering the archived observed baselines and 24 pilot draws within the original tolerance; this is archive-informed targeted compatibility, not a full rerun or a general proof of portability. The secondary event-study estimates are limited by overlapping treatment/placebo windows and do not identify event-specific effects or causal mechanisms. Compatibility is not equivalence or forecasting superiority.
+ 
+The existing historical workbooks remain untouched in Git history and the working tree. Their rights are not newly established; exclude them from the new downloadable release archive and verify that exclusion before any release or Zenodo deposit. MIT applies to original code/documentation only. The historical root manifest covers the full historical checkout; in the code-only source archive the eight workbook paths are intentionally absent. Use the v1.1.0 public-subset manifest to verify the corrected code files.
+ 
+No v1.1.0 Zenodo DOI is asserted before a new deposit is actually published. The associated research is not represented as accepted or published in a journal.
+ 
 Research code, documented inputs and archived results associated with *Temporal organization of intraday multifractality in XAUUSD: surrogates, temporal ablations, and conditional volatility models* (Baldiviezo Romero, 2026).
 
 The study investigates the temporal organization of scaling statistics in 15-minute XAUUSD returns (2003–2026), with a 30-minute analysis for comparison. It uses DFA/MF-DFA, surrogate constructions, temporal ablations, conditional-volatility benchmarks, and secondary analyses of jump-related event windows. Comparisons among the tested mechanisms do not, by themselves, identify a unique causal mechanism.
 
 ## Repository contents
 
-The executable analysis is in [`notebooks/XAUUSD_COLAB_ALL_STAGES.ipynb`](notebooks/XAUUSD_COLAB_ALL_STAGES.ipynb). When run in Google Colab, its cells write Python modules for the base analysis and Stages 1–8, including Stages 6B, 7B and 7C. The notebook has 14 code cells and two Markdown cells; it contains no saved execution outputs.
+The historical executable analysis is in [`notebooks/XAUUSD_COLAB_ALL_STAGES.ipynb`](notebooks/XAUUSD_COLAB_ALL_STAGES.ipynb). When run in Google Colab, its cells write Python modules for the base analysis and Stages 1–8, including Stages 6B, 7B and 7C. The notebook has 14 code cells and two Markdown cells; it contains no saved execution outputs.
 
 | Analysis | Archived workbook |
 | --- | --- |

@@ -6,11 +6,11 @@ authors:
   - family-names: "Baldiviezo Romero"
     given-names: "Ramiro Junior"
     orcid: "https://orcid.org/0009-0002-0962-9676"
-version: "1.0.1"
+version: "1.1.0"
 license: MIT
 repository-code: "https://github.com/ramirobaldiviezo532/xauusd-intraday-multifractality"
 abstract: >-
-  Google Colab code and archived workbooks associated with an analysis of
+  Research software and targeted correction code associated with an analysis of
   intraday XAUUSD multifractality using MF-DFA, surrogate data, temporal
   ablations, conditional-volatility benchmarks and secondary jump analyses.
   Research materials include an integrity manifest and documentation of
