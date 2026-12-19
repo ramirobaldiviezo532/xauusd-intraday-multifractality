@@ -1,0 +1,16 @@
+{
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "statsmodels": "0.15.0"
+  },
+  "input_sha": "8ecc6e7386d2ae1659759f849253cc18e4fec3eefae40dfb60db28777be71664",
+  "reference_sha": {
+    "S3_Stage8_All_Replicates.csv": "71c6a28c1697df9ec3d85ac9784c5b6f692a8692aa03a3f1ab17e95a76a03d61",
+    "S4_Stage8_Endpoint_Tests_FDR.csv": "901fcb149d9a8b8582d2e2dd16fa0a4990e5b627284019f49603b84d77febf4c",
+    "S6_Stage5_EventStudy_Pairs_DiD.csv": "0579ba2d8344799b0a7e2ace2cb4143a9b8ec8521f377a7c69ad60ad704a278a"
+  },
+  "protocol": "fixed-zero-mask_v1"
+}
