@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+statsmodels
+ruptures
+joblib
+tabulate
+matplotlib
+openpyxl
+xlsxwriter

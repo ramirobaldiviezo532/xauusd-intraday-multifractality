@@ -1,0 +1,14 @@
+{
+  "status": "source_identity_relative_to_manifest_verified",
+  "modules_verified": 12,
+  "stage5_sha256": "60c0acb02ff8f4f9b1f1bd9891ddcdd77faf769e89992f74468227fefc607c99",
+  "earlier_embedded_sha256": "635c5c38be0e414e497b7ae3f5bc9c1d5747f8b4da4365fe0dce2fd9fd93f531",
+  "difference": "one trailing ASCII space; identical Python ASTs",
+  "historical_workbook_sha256": "34bcff45aef2c0a51017dd9c25a1b892733b8b96b3cd1fd1c8c042650a6a97e1",
+  "later_workbook_sha256": "d743155c834f5cb712b5ede7495129668daf5d3a0932c03c99ff7d87c3fc2496",
+  "date_pairs_equal": {
+    "30_day": 79,
+    "60_day": 44
+  },
+  "scope": "source recovery does not verify numerical generation of historical workbooks; no workbook substituted"
+}
