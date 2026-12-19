@@ -7,6 +7,8 @@ authors:
     given-names: "Ramiro Junior"
     orcid: "https://orcid.org/0009-0002-0962-9676"
 version: "1.1.0"
+doi: "10.5281/zenodo.25406700"
+date-released: "2026-12-19"
 license: MIT
 repository-code: "https://github.com/ramirobaldiviezo532/xauusd-intraday-multifractality"
 abstract: >-

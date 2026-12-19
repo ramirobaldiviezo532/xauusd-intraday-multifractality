@@ -1,6 +1,6 @@
 # Intraday multifractality in XAUUSD
 
-## v1.1.0 source revision — code and documentation only; release pending
+## v1.1.0 source revision — code and documentation only; archived release
  
 The targeted fixed-zero-mask correction to sign and magnitude shuffling holds the observed zero-return positions fixed and permutes only nonzero signs or magnitudes within intraday slots, preserving the intended invariants. The corrected inference uses 796 new draws and 2,388 unaffected historical draws (3,184 combined records); the original 3,184-record Stage 8 library is historical only. Both primary BH families were recalculated (32 adjusted values across 96 contrasts), with all eight global compatibility classifications unchanged. These are archived results: no new simulation or complete independent reproduction is claimed by this repository revision.
  
@@ -8,9 +8,9 @@ The code in [revisions/v1.1.0](revisions/v1.1.0/PUBLIC_SCOPE.md) is the unmodifi
  
 The MF-DFA estimator sensitivity and archive-grid diagnostics indicate sensitivity to the moment and scale grid: the reconstructed integer maxima were 680 and 682 instead of 681 and 683, recovering the archived observed baselines and 24 pilot draws within the original tolerance; this is archive-informed targeted compatibility, not a full rerun or a general proof of portability. The secondary event-study estimates are limited by overlapping treatment/placebo windows and do not identify event-specific effects or causal mechanisms. Compatibility is not equivalence or forecasting superiority.
  
-The existing historical workbooks remain untouched in Git history and the working tree. Their rights are not newly established; exclude them from the new downloadable release archive and verify that exclusion before any release or Zenodo deposit. MIT applies to original code/documentation only. The historical root manifest covers the full historical checkout; in the code-only source archive the eight workbook paths are intentionally absent. Use the v1.1.0 public-subset manifest to verify the corrected code files.
+The existing historical workbooks remain untouched in Git history and the working tree. Their rights are not newly established; they are excluded from the GitHub-generated source archive. The exact commit's downloaded GitHub archive was verified (45 matching files; eight historical XLSX intentionally excluded). MIT applies to original code/documentation only. The historical root manifest covers the full historical checkout; in the code-only source archive the eight workbook paths are intentionally absent. Use the v1.1.0 public-subset manifest to verify the corrected code files.
  
-No v1.1.0 Zenodo DOI is asserted before a new deposit is actually published. The associated research is not represented as accepted or published in a journal.
+The corrected software snapshot is archived under the version-specific Zenodo DOI [10.5281/zenodo.25406700](https://doi.org/10.5281/zenodo.25406700) (published 2026-12-19). The GitHub release title is v1.1.0, while its original archival tag is `v.1.0.2`; both refer to commit `b20a5512b65841053b2c426803bf6164be9f54eb`. The archival tag is retained to preserve links. The associated research is not represented as accepted or published in a journal.
  
 Research code, documented inputs and archived results associated with *Temporal organization of intraday multifractality in XAUUSD: surrogates, temporal ablations, and conditional volatility models* (Baldiviezo Romero, 2026).
 
@@ -66,6 +66,7 @@ The `LICENSE` file grants MIT rights to original repository code and associated 
 
 - **Archived v1.0.0 (2026-11-05):** [GitHub release](https://github.com/ramirobaldiviezo532/xauusd-intraday-multifractality/releases/tag/v1.0.0), commit `b211531df4b6539c2715cea12ba013b94f3592cc`, and Zenodo version DOI [10.5281/zenodo.23970440](https://doi.org/10.5281/zenodo.23970440). The Zenodo v1.0.0 archive has been checked against the release archive by MD5 and individual files.
 - **All versions:** Zenodo concept DOI [10.5281/zenodo.23970439](https://doi.org/10.5281/zenodo.23970439) resolves to the most recent archived version. It is not the DOI of a specific software version.
-- **v1.0.1:** documentation/provenance refresh, with the eight archived XLSX files unchanged and no claimed new numerical run; see [`CHANGELOG.md`](CHANGELOG.md). When Zenodo archives a newly published GitHub release it assigns a **new version-specific DOI**. Consult its version record before citing it; no unissued DOI is asserted here.
+- **Archived v1.0.1 (2026-11-09):** documentation/provenance refresh, with the eight archived XLSX files unchanged and no claimed new numerical run; Zenodo version DOI [10.5281/zenodo.24073100](https://doi.org/10.5281/zenodo.24073100).
+- **Archived corrected code v1.1.0 (2026-12-19):** [GitHub release (original archival tag `v.1.0.2`)](https://github.com/ramirobaldiviezo532/xauusd-intraday-multifractality/releases/tag/v.1.0.2), commit `b20a5512b65841053b2c426803bf6164be9f54eb`, and Zenodo version DOI [10.5281/zenodo.25406700](https://doi.org/10.5281/zenodo.25406700). The archive's tag is kept unchanged to protect existing references; the code version is 1.1.0.
 
-For reproducible citations of an exact software snapshot, prefer the version-specific Zenodo DOI and the corresponding GitHub release/tag. The release archives a research software snapshot and its historical results; checksum agreement does not demonstrate a complete rerun from the original, unavailable input CSV files.
+For reproducible citations of an exact software snapshot, prefer the version-specific Zenodo DOI and the corresponding GitHub release/tag. The latest release archives a code-only research software snapshot; earlier archival releases contain historical numerical workbooks. Checksum agreement does not demonstrate a complete rerun from the original, unavailable input CSV files.
